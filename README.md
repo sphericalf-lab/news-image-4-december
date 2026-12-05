@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/news-image-20261204/sphericalf-lab/news-image-4-december/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 [![reward](https://make.fun/badge/news-image-20261204/sphericalf-lab/news-image-4-december/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 
-One image summing up world news of Friday 4 December 2026 — 12 stories across 7 regions, drawn as a newspaper infographic with a world map: a blast at Russia's Sarov nuclear arms centre, Ukraine's deep strikes on the Sverdlov explosives plant, the fake Macron–Burnham transcript, the Strait of Hormuz tanker war, Huang's Senate grilling, and more.
+A single image summing up world news of Friday 4 December 2026: twelve stories across seven regions drawn as a newspaper infographic with a world map. The lead story is a blast at Russia's Sarov nuclear arms centre that kills five, and other stories include Ukraine striking the Sverdlov explosives plant, a fake Macron-Burnham transcript denounced by the UK and France, the Strait of Hormuz tanker war, and Nvidia chief Huang's Senate grilling.
 
 ## Run it
 
@@ -12,7 +12,7 @@ One image summing up world news of Friday 4 December 2026 — 12 stories across 
 python3 main.py
 ```
 
-It writes the image to `/output/entry.png` (or `$MAKEFUN_OUTPUT_DIR/entry.png`).
+The image is written to `$MAKEFUN_OUTPUT_DIR/entry.png` (or `/output/entry.png` when that variable is unset).
 
 ---
 
